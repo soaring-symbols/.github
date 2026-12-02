@@ -31,7 +31,7 @@
 - **Alliance marks** for oneworld, SkyTeam and Star Alliance.
 - **A JSON and image API**, no key needed: [`/api/airlines/VN`](https://soaringsymbols.org/api/airlines/VN) for an airline's data, [`/api/airlines/VN/icon.png`](https://soaringsymbols.org/api/airlines/VN/icon.png) for a mark as SVG or PNG.
 - **React, Vue and Svelte components**, in beta: [`@soaring-symbols/react`](https://www.npmjs.com/package/@soaring-symbols/react), [`@soaring-symbols/vue`](https://www.npmjs.com/package/@soaring-symbols/vue) and [`@soaring-symbols/svelte`](https://www.npmjs.com/package/@soaring-symbols/svelte) show any airline's or alliance's mark by its code or name.
-- **Apps and plugins**: the [Raycast extension](https://www.raycast.com/anhthang/soaring-symbols), the [Framer plugin](https://www.framer.com/marketplace/plugins/soaring-symbols/), the [Webflow app](https://github.com/soaring-symbols/webflow), the [Miro app](https://github.com/soaring-symbols/miro) and the [draw.io libraries](https://github.com/soaring-symbols/soaring-symbols/tree/main/packages/drawio), with a Figma plugin in review; the [ecosystem page](https://soaringsymbols.org/ecosystem) lists them all.
+- **Apps and plugins**: the [Raycast extension](https://www.raycast.com/anhthang/soaring-symbols), the [Framer plugin](https://www.framer.com/marketplace/plugins/soaring-symbols/), the [Webflow app](https://github.com/soaring-symbols/webflow), the [Miro app](https://github.com/soaring-symbols/miro) and the [draw.io libraries](https://github.com/soaring-symbols/soaring-symbols/tree/main/packages/drawio), with the Figma and [Penpot](https://github.com/soaring-symbols/penpot) plugins in review; the [ecosystem page](https://soaringsymbols.org/ecosystem) lists them all.
 
 ## Contributing
 
