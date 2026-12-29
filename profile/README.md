@@ -26,7 +26,7 @@
 
 ## What's here
 
-- **Logos, icons and tails** for 200+ airlines around the world, with stacked lockups, monochrome versions in `currentColor` and versions for dark backgrounds.
+- **1,300+ SVG logos, icons and tails** for 250+ airlines around the world, with stacked lockups, monochrome versions in `currentColor` and versions for dark backgrounds.
 - **Airline data**: IATA and ICAO codes, callsign, country, hubs, alliance, founding year and brand color, with renames, mergers and earlier logos kept.
 - **Alliance marks** for oneworld, SkyTeam, Star Alliance and more.
 - **A JSON and image API**, no key needed: [`/api/airlines/VN`](https://soaringsymbols.org/api/airlines/VN) for an airline's data, [`/api/airlines/VN/icon.png`](https://soaringsymbols.org/api/airlines/VN/icon.png) for a mark as SVG or PNG.
